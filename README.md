@@ -66,7 +66,7 @@ cd src-tauri && cargo test
 
 TuxTune is free to use. If it saves you time or you enjoy the design, you can support ongoing development here:
 
-- [Support on Ko-fi](https://ko-fi.com/MouadaZakaria) *(or GitHub Sponsors / Gumroad)*
+- [Support on Ko-fi](https://ko-fi.com/MouadaZakaria)
 
 ## License
 
