@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+src-tauri/target/
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Editor / OS / backups
+.DS_Store
+Thumbs.db
+*.log
+*.bak
+*.bak-*
+.vscode/
+.idea/

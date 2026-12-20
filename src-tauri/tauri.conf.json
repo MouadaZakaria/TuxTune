@@ -1,0 +1,48 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "TuxTune",
+  "version": "0.1.0",
+  "identifier": "io.tuxtune.desktop",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "withGlobalTauri": false,
+    "windows": [
+      {
+        "label": "main",
+        "title": "TuxTune",
+        "width": 1120,
+        "height": 740,
+        "minWidth": 860,
+        "minHeight": 600
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'; font-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost; img-src 'self' asset: http://asset.localhost data: blob:; style-src 'self' 'unsafe-inline'",
+      "devCsp": "default-src 'self' http://localhost:1420; script-src 'self' 'unsafe-inline' http://localhost:1420; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'; font-src 'self' data: http://localhost:1420; connect-src 'self' ipc: http://ipc.localhost http://localhost:1420 ws://localhost:1420; img-src 'self' asset: http://asset.localhost data: blob: http://localhost:1420; style-src 'self' 'unsafe-inline' http://localhost:1420"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["deb"],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "category": "Utility",
+    "shortDescription": "Linux network, power, GPU, and snapshot control center",
+    "longDescription": "Secure, unprivileged-first Ubuntu control center for network tuning, hotspot sharing, power profiles, battery thresholds, GPU telemetry, and validated settings snapshots.",
+    "linux": {
+      "deb": {
+        "depends": ["pkexec"]
+      }
+    }
+  }
+}
