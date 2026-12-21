@@ -71,3 +71,5 @@ TuxTune is free to use. If it saves you time or you enjoy the design, you can su
 ## License
 
 MIT — see [LICENSE](LICENSE) for details.
+
+![Downloads](https://img.shields.io/github/downloads/MouadaZakaria/TuxTune/total)
